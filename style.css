@@ -1,0 +1,44 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  transition: background-color 0.3s, color 0.3s;
+}
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+h1 { margin-top: 0; color: #2c3e50; }
+p { line-height: 1.6; color: #555; }
+.btn {
+  display: inline-block;
+  margin: 10px 5px 0;
+  padding: 10px 20px;
+  background-color: #2ea44f;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+.btn:hover { background-color: #248a3e; }
+.btn-secondary { background-color: #555; }
+.btn-secondary:hover { background-color: #333; }
+
+/* Dark Mode Styles */
+body.dark-mode { background-color: #18191a; color: #e4e6eb; }
+body.dark-mode .card { background-color: #242526; box-shadow: 0 4px 15px rgba(0,0,0,0.4); }
+body.dark-mode h1 { color: #ffffff; }
+body.dark-mode p { color: #b0b3b8; }
